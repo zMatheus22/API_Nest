@@ -1,0 +1,15 @@
+### POST, criando um novo usuário 
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "name": "Matheus",
+  "email": "matheus@mail.com",
+  "password": "123456"
+}
+
+######
+
+# GET, listando todos os usuários
+GET http://localhost:3000/usuarios
+
