@@ -8,7 +8,7 @@ export class ProdutoController {
   @Post()
   async criarProduto(@Body() dadosProduto: any): Promise<any> {
     this.produtoRepository.salvar(dadosProduto);
-    return { dadosProduto };
+    return { message: 'Produto criado com sucesso' };
   }
 
   @Get()
