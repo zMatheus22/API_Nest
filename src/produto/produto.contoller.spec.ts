@@ -49,9 +49,31 @@ describe('ProdutoController', () => {
 
     test('deve retornar a lista de produtos cadastrados', async () => {
       const produtosMock = [
-        { nome: 'Produto A', preco: 10.0 },
-        { nome: 'Produto B', preco: 20.0 },
-        { nome: 'Produto C', preco: 30.0 },
+        {
+          nome: 'Figura de ação Marvel Homem Aranha Olympus Homem Aranha E6358 de Hasbro Classic',
+          valor: 70.0,
+          quantidadeDisponivel: 10,
+          descricao: 'Produto novo, bem acabado, alegria para colecionadores',
+          caracteristicas: [
+            {
+              nome: 'Fabricante',
+              descricao: 'Iron Studios',
+            },
+            {
+              nome: 'material',
+              descricao: 'Plástico',
+            },
+          ],
+          imagens: [
+            {
+              url: 'https://i.imgur.com/dwDZICq.jpg',
+              descricao: 'Imagem do Homem Aranha',
+            },
+          ],
+          categoria: 'Colecionáveis',
+          dataCriacao: '2022-10-12T14:22:53.496Z',
+          dataAtualizacao: '2022-10-12T14:22:53.496Z',
+        },
       ];
 
       repository.listar.mockResolvedValue(produtosMock);
@@ -59,7 +81,7 @@ describe('ProdutoController', () => {
       const resultado = await controller.listarProdutos();
 
       expect(resultado).toEqual(produtosMock);
-      expect(resultado).toHaveLength(3);
+      expect(resultado).toHaveLength(1);
       expect(repository.listar).toHaveBeenCalledTimes(1);
     });
   });
