@@ -32,3 +32,32 @@ Content-Type: application/json
 
 # GET, para listar todos os produtos
 GET http://localhost:3000/produtos
+
+
+####
+
+## Endpoints com erro
+
+POST http://localhost:3000/produtos
+Content-Type: application/json
+
+{
+  "nome": "Figura de ação Marvel Homem Aranha Olympus Homem Aranha E6358 de Hasbro Classic",
+  "valor": 70.0,
+  "quantidadeDisponivel": 10,
+  "descricao": "Produto novo, bem acabado, alegria para colecionadores",
+  "caracteristicas": [
+    {
+      "nome": "Fabricante",
+      "teste": "Iron Studios"
+    }
+  ],
+  "imagens": [
+    {
+      "url": "https://i.imgur.com/dwDZICq.jpg",
+      "teste": "Imagem do Homem Aranha"
+    }
+  ],
+  "categoria": "Colecionáveis",
+  "dataAtualizacao": "2022-10-12T14:22:53.496Z"
+}
