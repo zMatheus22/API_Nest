@@ -95,6 +95,7 @@ describe('UsuarioController', () => {
       const novoUsuario = {
         nome: 'Carlos Oliveira',
         email: 'carlos@email.com',
+        senha: 'senha123',
       };
       repository.salvar.mockResolvedValue(undefined);
 
@@ -114,7 +115,7 @@ describe('UsuarioController', () => {
       const dadosCompletos = {
         nome: 'Ana Costa',
         email: 'ana@email.com',
-        telefone: '11999998888',
+        senha: 'senhaSegura',
       };
 
       repository.salvar.mockResolvedValue(undefined);
